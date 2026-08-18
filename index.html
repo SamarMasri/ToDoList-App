@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src='script.js'></script>
+
+</head>
+<body>
+     
+    <div class="TODOINPUT-container">
+        <h1>ToDoInput</h1>
+        <div class="content">
+           <form id="taskForm">
+    <div class="textArea">
+        <i class="fa-solid fa-list fa-2xl"></i>
+       <input id="newTask" placeholder="New ToDo">
+
+    </div>
+    <p id="errorMsg"></p>
+    <button type="submit" id="addTaskBtn">Add New Task</button>
+
+    <div class="container">
+            <p id="quote">is simpdummy text of thr industy, the etraset's Body Type sheets. It has survived not only many decadep .</p>
+            <p id="author">author</p>
+
+        </div>
+</form>
+
+
+           
+        
+    </div>
+
+
+<div class="todolist_container">
+<h1>Todo List</h1>
+    <div class="filter">
+            <button  id="allBtn"> All</button>
+            <button  id="doneBtn">Done</button>
+            <button  id="todoBtn">Todo</button>
+
+
+            
+</div>
+            
+            </div>
+
+
+            
+    <div class="toDoList">
+            <div class="todo">
+                <ul id="tasksList"></ul>
+<div class="delete-buttons">
+    <button id="deleteDone">Delete Done Tasks</button>
+    <div id="deleteDoneAlert" class="alert-box">
+        <div class="alert-content">
+          <h1>Delete Done Task</h1>
+          <p>Are you Sure You want to delete all completed Tasks?</p>
+          <button id="confirmBtn">Confirm</button>
+          <button id="cancelBtn">Cancel</button>
+        </div>
+    </div>
+    <button id="deleteAll">Delete All Tasks</button>
+   <div id="deleteAllAlert" class="alert-box">
+
+               
+        <div class="alert-content">
+          <h1>Delete All Tasks</h1>
+          <p>Are you Sure You want to delete all tasks?</p>
+          <button id="confirmAllBtn">Confirm</button>
+          <button id="cancelAllBtn">Cancel</button>
+        </div>
+
+    </div>
+</div>
+            </div>
+        
+    </div>
+
+
+
+
+</div>
+    
+
+
+
+
+  
+    
+
+    
+
+
+<!-- Modal to rename task -->
+<div id="editTaskModal" class="modal" style="display:none;">
+    <div class="modal-content">
+        <h2>Rename Task</h2>
+        <input type="text" id="editTaskInput" placeholder="Edit Task">
+        <button id="saveEditBtn">Save</button>
+        <button id="cancelEditBtn">Cancel</button>
+    </div>
+</div>
+</body>
+</html>
